@@ -1,0 +1,3 @@
+# Contributing
+
+Contribute original engineering guides, verified references, and synthetic tests. Open an issue proposing a change; include official document URLs and date for legal updates, and distinguish drafts from enacted or commenced provisions. Never submit personal data, customer code, screenshots of real records, secrets, live incident details or copied private reports. Do not label a heuristic as a confirmed violation. Run `python3 scripts/validate_sources.py` and `python3 -m unittest discover -s tests -v`. Review source hashes and list changes in the changelog. See SECURITY.md for sensitive reports.

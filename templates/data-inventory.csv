@@ -1,0 +1,2 @@
+activity_id,activity,data_category,source,data_subject,controller,processor,purpose,lawful_ground_status,special_category,child_data,necessary_fields,recipient,country_or_region,transfer_safeguard,retention_rule,access_control,deletion_method,owner,review_date,evidence
+EXAMPLE-001,Synthetic support inquiry,Contact details,User submission,Fictional adult,[confirm],[confirm],Reply to inquiry,[confirm],No,[assess],Email only,[confirm],[confirm],[assess],[justify],[verify],[verify],[owner],[date],Synthetic example only

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PrivacyGuard LK"
+  short_description: "Sri Lanka PDPA privacy engineering and repo audit"
+  default_prompt: "Use PrivacyGuard LK to assess this project's personal data flows, verify current Sri Lankan PDPA requirements, and propose evidence-based privacy and security improvements."
